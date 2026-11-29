@@ -1,86 +1,77 @@
+'use client';
 
+import React from 'react';
+import { experiences } from '../data/portfolioData';
+import { HoverCard, Reveal, SectionHeader } from './MotionPrimitives';
 
-import React from "react";
-
-const experiences = [
-  {
-    title: "Software Engineer",
-    company: "Farmseasy Tech Solutions PVT LTD .",
-    date: "June 2025 - Present",
-    description: (
-      <>
-        Working on modern, responsive web applications using React.js, Tailwind CSS, and Node.js.
-        <p>
-          We are designing the flight booking website for users to easily book
-          flight tickets using this web application.
-        </p>
-      </>
-    ),
-  },
-  {
-    title: "Software Engineer Intern",
-    company: "Multifly Travels.",
-    date: "Feb 2025 - May 2025",
-    description: (
-      <>
-        Working on modern, responsive web applications using React.js, Tailwind CSS, and Node.js.
-        <p>
-          We are designing the flight booking website for users to easily book
-          flight tickets using this web application.
-        </p>
-      </>
-    ),
-  },
-  {
-    title: "Fullstack Developer Intern",
-    company: "Acmegrade Pvt Ltd.",
-    date: "Feb 2023 - Apr 2023",
-    description: (
-      <>
-        Developed a web application for a training purpose using PHP, Bootstrap, and PHP.
-        <p>
-          I have designed the E-commerce website using HTML, CSS, JavaScript,
-          and PHP with backend.
-        </p>
-      </>
-    ),
-  },
-];
-
-const Experience = () => {
+export default function Experience() {
   return (
     <section
       id="experience"
-      className="w-full py-20 px-6 md:px-20 bg-gradient-to-r from-blue-400 to-purple-500 text-white"
+      className="py-16 sm:py-20 border-t border-slate-200/80 dark:border-slate-800/80"
     >
-      <div className="border-t-2 border-gray-600 mb-12"></div>
+      <SectionHeader
+        eyebrow="Work History"
+        title="Experience"
+        subtitle="Building production AI workflows, RAG pipelines, and full-stack web applications."
+      />
 
-      <div className="max-w-6xl mx-auto">
-        <h2 className="text-4xl font-bold mb-12 text-center">My Experience</h2>
+      <div className="relative pl-6 sm:pl-8 space-y-6 before:absolute before:left-[7px] sm:before:left-[11px] before:top-4 before:bottom-4 before:w-px before:bg-gradient-to-b before:from-blue-600 before:via-slate-300 dark:before:via-slate-700 before:to-transparent">
+        {experiences.map((exp, idx) => (
+          <Reveal key={exp.id} delay={idx * 0.06}>
+            <div className="relative">
+              <span
+                className={`absolute -left-[25px] sm:-left-[29px] top-7 w-3.5 h-3.5 rounded-full border-2 ${
+                  idx === 0
+                    ? 'bg-blue-600 border-blue-200 dark:border-slate-950 shadow-[0_0_0_4px_rgba(37,99,235,0.18)]'
+                    : 'bg-slate-300 dark:bg-slate-700 border-white dark:border-slate-950'
+                }`}
+              />
+              <HoverCard className="p-6 sm:p-7">
+                <div className="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8">
+                  <div className="md:col-span-4 space-y-1.5">
+                    <p className="font-mono text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+                      {exp.period}
+                    </p>
+                    <span className="inline-block text-xs font-medium px-2.5 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300 border border-blue-200/70 dark:border-blue-800/60">
+                      {exp.type}
+                    </span>
+                  </div>
 
-        <div className="grid sm:grid-cols-1 md:grid-cols-2 gap-8">
-          {experiences.map((experience, index) => (
-            <div
-              key={index}
-              tabIndex={0} // Make it focusable for mobile simulation
-              className="w-full bg-gray-800 rounded-2xl p-6 shadow-lg transition-all duration-300 min-h-[22rem] cursor-pointer group outline-none hover:shadow-xl hover:bg-gradient-to-br hover:from-[#1e3a8a] hover:to-[#2563eb] hover:scale-105 focus:bg-gradient-to-br focus:from-[#1e3a8a] focus:to-[#2563eb] active:bg-gradient-to-br active:from-[#1e3a8a] active:to-[#2563eb]"
-            >
-              <h3 className="text-xl font-semibold mb-2 group-hover:text-indigo-200 group-focus:text-indigo-200">
-                {experience.title}
-              </h3>
-              <p className="text-sm mb-2 text-gray-400">{experience.company}</p>
-              <p className="text-sm mb-4 text-gray-300">{experience.date}</p>
-              <div className="text-base text-gray-300 group-hover:text-gray-100 group-focus:text-gray-100 space-y-1">
-                {experience.description}
-              </div>
+                  <div className="md:col-span-8">
+                    <h3 className="font-display text-lg sm:text-xl font-bold text-slate-900 dark:text-slate-50">
+                      {exp.role}
+                    </h3>
+                    <p className="text-sm font-semibold text-blue-600 dark:text-blue-400 mt-0.5 mb-4">
+                      {exp.company}
+                    </p>
 
-              <div className="mt-4 h-1 w-full bg-transparent group-hover:bg-indigo-300 group-focus:bg-indigo-300 transition-all duration-300"></div>
+                    <ul className="space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
+                      {exp.highlights.map((item, i) => (
+                        <li key={i} className="flex items-start gap-2.5">
+                          <span className="mt-2 w-1.5 h-1.5 rounded-full bg-blue-500 shrink-0" />
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+
+                    <div className="flex flex-wrap gap-1.5">
+                      {exp.stack.map((tech) => (
+                        <span
+                          key={tech}
+                          className="px-2.5 py-0.5 rounded-md font-mono text-xs bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300"
+                        >
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </HoverCard>
             </div>
-          ))}
-        </div>
+          </Reveal>
+        ))}
       </div>
     </section>
   );
-};
-
-export default Experience;
+}

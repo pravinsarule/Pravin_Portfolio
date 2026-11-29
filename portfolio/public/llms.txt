@@ -1,0 +1,31 @@
+# Pravin Sarule — AI Engineer | Generative AI | LLM Applications
+
+> Official portfolio of Pravin Sarule, an AI Engineer based in Chhatrapati Sambhajinagar, Maharashtra, India, open to full-time AI Engineer, Generative AI, and LLM Application Developer roles.
+
+## Summary
+Pravin Sarule has over one year of professional experience developing AI-powered web applications, Retrieval-Augmented Generation (RAG) workflows, and agent-based solutions. He specializes in legal document processing, Python/FastAPI and Node.js microservices, React.js/Next.js frontends, and Google Cloud deployment.
+
+## Core Engineering Competencies
+- **RAG & Agentic AI Systems**: LangChain, LangGraph, LlamaIndex, Qdrant, Pinecone, Embeddings, Prompt Engineering, LLM Evaluation, MCP
+- **Document AI & Applied ML**: Google Document AI, OCR, PyTorch, TensorFlow, Keras, OpenCV, Scikit-learn, NLP
+- **Microservices & Cloud**: Python, FastAPI, Django REST Framework, Node.js, React.js, Next.js, PostgreSQL, MongoDB, Redis, GCP, Cloud Run, AWS, Docker, Kubernetes, CI/CD
+
+## Experience
+- **AI Engineer** at Nexintel AI Pvt. Ltd. (July 2025 – Present): Legal AI applications for advocates, document summarization, legal research assistance, RAG, embeddings, Google Cloud deployment.
+- **Software Engineer Intern** at Multifly Travels (February 2025 – June 2025): Flight ticket booking engine with Amadeus GDS APIs, Node.js, React.js, PostgreSQL, MongoDB.
+
+## Selected Live Projects
+- **Jurinex.ai** (https://jurinex.ai): Legal AI platform for advocates with document summarization, legal drafting, and RAG retrieval.
+- **Classmate.ai** (https://classmateai.co.in): AI-powered education platform with LMS, document OCR, notes, and collaboration.
+- **Plant Disease Detection** (https://plantdeseasedetection-m3xsbnkorsm9urv4wcfm5f.streamlit.app/): TensorFlow & Flask leaf disease classifier.
+- **Eye Blink Detection System** (https://eyeblibkusingopencv-i5iqiuqctfj6xbsr6yejzp.streamlit.app/): Real-time OpenCV & Mediapipe computer vision pipeline.
+
+## Education
+- B.Tech in Artificial Intelligence & Machine Learning (2021 – 2025), Deogiri Institute of Engineering and Management Studies, Chhatrapati Sambhajinagar (CGPA: 7.89/10).
+
+## Contact
+- Email: pravinsarule617@gmail.com
+- Phone: +91 7499303475
+- GitHub: https://github.com/pravinsarule
+- LinkedIn: https://www.linkedin.com/in/pravin-sarule-749138213
+- Website: https://pravinportfoliosites.netlify.app
